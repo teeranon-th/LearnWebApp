@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mercer Studio — Minimal Design & Direction</title>
+  <meta
+    name="description"
+    content="An independent design studio crafting refined brand identities, digital experiences, and editorial publications."
+  />
+
+  <!-- Elegant serif + clean sans-serif pairing (falls back gracefully offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Mercer Studio Home">
+        Mercer <span class="brand-light">Studio</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-controls="primaryNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Home Section -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">Independent Design Practice</p>
+        <h1 class="hero-title reveal">
+          Quiet clarity for brands built to <em>endure</em>.
+        </h1>
+        <p class="hero-subtitle reveal">
+          We partner with founders, architects, and cultural institutions to shape
+          considered identities, serene digital spaces, and timeless print editions.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#portfolio" class="btn btn-primary">Explore Portfolio</a>
+          <a href="#contact" class="btn btn-text">Start a Conversation &rarr;</a>
+        </div>
+      </div>
+
+      <div class="container hero-footer">
+        <span class="hero-meta">Brand Identity &middot; Digital &middot; Editorial</span>
+        <a href="#portfolio" class="scroll-cue" aria-label="Scroll to portfolio">
+          <span>Scroll</span>
+          <span class="scroll-line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. Portfolio Section -->
+    <section id="portfolio" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title">Portfolio</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects by discipline">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+              All
+            </button>
+            <button type="button" class="filter-btn" data-filter="identity" aria-pressed="false">
+              Identity
+            </button>
+            <button type="button" class="filter-btn" data-filter="digital" aria-pressed="false">
+              Digital
+            </button>
+            <button type="button" class="filter-btn" data-filter="editorial" aria-pressed="false">
+              Editorial
+            </button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Project 1 -->
+          <article class="portfolio-card reveal" data-category="identity">
+            <button type="button" class="card-trigger" data-project="0">
+              <div class="card-media art-sand">
+                <svg class="art-svg" viewBox="0 0 400 280" fill="none" aria-hidden="true">
+                  <rect x="65" y="45" width="270" height="190" stroke="#8C775C" stroke-opacity="0.45" stroke-width="1" />
+                  <circle cx="200" cy="140" r="64" stroke="#1B1A18" stroke-opacity="0.28" stroke-width="1" />
+                  <path d="M136 140C136 104.654 164.654 76 200 76C235.346 76 264 104.654 264 140" fill="#8C775C" fill-opacity="0.14" />
+                  <line x1="110" y1="200" x2="290" y2="200" stroke="#1B1A18" stroke-opacity="0.22" stroke-width="1" />
+                </svg>
+                <span class="art-index">01</span>
+              </div>
+              <div class="card-meta">
+                <div>
+                  <h3 class="card-title">Maison Verre</h3>
+                  <p class="card-category">Brand Identity &middot; 2026</p>
+                </div>
+                <span class="card-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="portfolio-card reveal" data-category="digital">
+            <button type="button" class="card-trigger" data-project="1">
+              <div class="card-media art-stone">
+                <svg class="art-svg" viewBox="0 0 400 280" fill="none" aria-hidden="true">
+                  <line x1="56" y1="70" x2="344" y2="70" stroke="#1B1A18" stroke-opacity="0.18" />
+                  <line x1="56" y1="210" x2="344" y2="210" stroke="#1B1A18" stroke-opacity="0.18" />
+                  <rect x="86" y="70" width="96" height="140" fill="#1B1A18" fill-opacity="0.06" stroke="#1B1A18" stroke-opacity="0.2" />
+                  <rect x="206" y="102" width="108" height="108" stroke="#8C775C" stroke-opacity="0.55" />
+                  <line x1="206" y1="138" x2="314" y2="138" stroke="#8C775C" stroke-opacity="0.35" />
+                </svg>
+                <span class="art-index">02</span>
+              </div>
+              <div class="card-meta">
+                <div>
+                  <h3 class="card-title">Kanso Architecture</h3>
+                  <p class="card-category">Digital Experience &middot; 2026</p>
+                </div>
+                <span class="card-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="portfolio-card reveal" data-category="editorial">
+            <button type="button" class="card-trigger" data-project="2">
+              <div class="card-media art-charcoal">
+                <svg class="art-svg" viewBox="0 0 400 280" fill="none" aria-hidden="true">
+                  <rect x="128" y="34" width="144" height="212" stroke="#FAF9F6" stroke-opacity="0.4" />
+                  <line x1="152" y1="68" x2="248" y2="68" stroke="#FAF9F6" stroke-opacity="0.35" />
+                  <line x1="152" y1="84" x2="218" y2="84" stroke="#C7B299" stroke-opacity="0.65" />
+                  <rect x="152" y="108" width="96" height="96" fill="#FAF9F6" fill-opacity="0.06" />
+                  <circle cx="200" cy="156" r="24" stroke="#C7B299" stroke-opacity="0.5" />
+                </svg>
+                <span class="art-index art-index-light">03</span>
+              </div>
+              <div class="card-meta">
+                <div>
+                  <h3 class="card-title">Stillness Quarterly</h3>
+                  <p class="card-category">Editorial &amp; Print &middot; 2025</p>
+                </div>
+                <span class="card-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="portfolio-card reveal" data-category="identity">
+            <button type="button" class="card-trigger" data-project="3">
+              <div class="card-media art-sage">
+                <svg class="art-svg" viewBox="0 0 400 280" fill="none" aria-hidden="true">
+                  <circle cx="200" cy="140" r="82" stroke="#4D5449" stroke-opacity="0.32" />
+                  <line x1="70" y1="140" x2="330" y2="140" stroke="#4D5449" stroke-opacity="0.4" />
+                  <path d="M118 188 Q200 100 282 188" stroke="#4D5449" stroke-opacity="0.3" stroke-width="1" />
+                  <circle cx="200" cy="140" r="4" fill="#4D5449" fill-opacity="0.55" />
+                </svg>
+                <span class="art-index">04</span>
+              </div>
+              <div class="card-meta">
+                <div>
+                  <h3 class="card-title">Lumen Botanicals</h3>
+                  <p class="card-category">Packaging &amp; Identity &middot; 2025</p>
+                </div>
+                <span class="card-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="portfolio-card reveal" data-category="digital">
+            <button type="button" class="card-trigger" data-project="4">
+              <div class="card-media art-taupe">
+                <svg class="art-svg" viewBox="0 0 400 280" fill="none" aria-hidden="true">
+                  <rect x="64" y="56" width="272" height="168" stroke="#1B1A18" stroke-opacity="0.22" />
+                  <rect x="92" y="84" width="128" height="112" fill="#FFFFFF" fill-opacity="0.38" />
+                  <line x1="238" y1="96" x2="306" y2="96" stroke="#1B1A18" stroke-opacity="0.35" />
+                  <line x1="238" y1="118" x2="294" y2="118" stroke="#1B1A18" stroke-opacity="0.2" />
+                  <line x1="238" y1="134" x2="302" y2="134" stroke="#1B1A18" stroke-opacity="0.2" />
+                  <rect x="238" y="168" width="52" height="18" stroke="#8C775C" stroke-opacity="0.65" />
+                </svg>
+                <span class="art-index">05</span>
+              </div>
+              <div class="card-meta">
+                <div>
+                  <h3 class="card-title">Atelier North</h3>
+                  <p class="card-category">Digital Showroom &middot; 2025</p>
+                </div>
+                <span class="card-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="portfolio-card reveal" data-category="editorial">
+            <button type="button" class="card-trigger" data-project="5">
+              <div class="card-media art-linen">
+                <svg class="art-svg" viewBox="0 0 400 280" fill="none" aria-hidden="true">
+                  <rect x="90" y="48" width="104" height="184" stroke="#1B1A18" stroke-opacity="0.26" />
+                  <rect x="206" y="48" width="104" height="184" fill="#8C775C" fill-opacity="0.1" stroke="#8C775C" stroke-opacity="0.4" />
+                  <line x1="112" y1="196" x2="172" y2="196" stroke="#1B1A18" stroke-opacity="0.25" />
+                  <circle cx="258" cy="126" r="28" stroke="#1B1A18" stroke-opacity="0.24" />
+                </svg>
+                <span class="art-index">06</span>
+              </div>
+              <div class="card-meta">
+                <div>
+                  <h3 class="card-title">Monolith Monograph</h3>
+                  <p class="card-category">Exhibition Book &middot; 2024</p>
+                </div>
+                <span class="card-arrow" aria-hidden="true">&#8599;</span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About Section -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-narrative reveal">
+          <p class="eyebrow">The Studio</p>
+          <h2 class="section-title">Thoughtful restraint, crafted with intent.</h2>
+          <p class="body-lead">
+            Founded in 2016, Mercer Studio works intentionally with a small number of
+            clients each season. We believe the most memorable work removes excess until
+            only meaning, proportion, and warmth remain.
+          </p>
+          <p class="body-text">
+            Every engagement begins with listening—understanding your audience, heritage,
+            and long-term ambitions before sketching a single line. Whether defining a
+            visual identity or designing a calm digital flagship, we favor clarity and
+            tactile detail over fleeting trends.
+          </p>
+
+          <dl class="stats-row">
+            <div>
+              <dt>Years Active</dt>
+              <dd>10+</dd>
+            </div>
+            <div>
+              <dt>Projects Delivered</dt>
+              <dd>64</dd>
+            </div>
+            <div>
+              <dt>Client Retention</dt>
+              <dd>82%</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="about-details reveal">
+          <h3 class="subheading">Capabilities</h3>
+          <ol class="capabilities-list">
+            <li>
+              <span class="cap-num">01</span>
+              <div>
+                <h4>Brand Strategy &amp; Direction</h4>
+                <p>Positioning, narrative frameworks, and cohesive visual systems.</p>
+              </div>
+            </li>
+            <li>
+              <span class="cap-num">02</span>
+              <div>
+                <h4>Visual Identity &amp; Print</h4>
+                <p>Wordmarks, bespoke typography pairings, stationery, and packaging.</p>
+              </div>
+            </li>
+            <li>
+              <span class="cap-num">03</span>
+              <div>
+                <h4>Web &amp; Digital Design</h4>
+                <p>Editorial websites, responsive design systems, and micro-interactions.</p>
+              </div>
+            </li>
+            <li>
+              <span class="cap-num">04</span>
+              <div>
+                <h4>Art Direction &amp; Editorial</h4>
+                <p>Monographs, lookbooks, exhibition catalogues, and campaign guidance.</p>
+              </div>
+            </li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4. Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Inquiries</p>
+          <h2 class="section-title">Let&rsquo;s build something lasting.</h2>
+          <p class="body-text">
+            We are currently booking select identity and digital commissions for the
+            upcoming quarter. Share a brief note about your timeline and goals—we reply
+            within two business days.
+          </p>
+
+          <div class="contact-meta">
+            <div class="meta-block">
+              <span class="meta-label">Email</span>
+              <div class="email-row">
+                <a href="mailto:hello@mercerstudio.example" id="emailText" class="meta-link">
+                  hello@mercerstudio.example
+                </a>
+                <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="meta-block">
+              <span class="meta-label">Studio Hours</span>
+              <p class="meta-value">Monday &ndash; Friday, 09:00 &ndash; 17:30</p>
+            </div>
+
+            <div class="meta-block">
+              <span class="meta-label">Availability</span>
+              <p class="meta-value">Working with clients worldwide</p>
+            </div>
+
+            <div class="meta-block">
+              <span class="meta-label">Elsewhere</span>
+              <ul class="social-links">
+                <li><a href="#contact">Instagram</a></li>
+                <li><a href="#contact">LinkedIn</a></li>
+                <li><a href="#contact">Journal</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Clara Bennett"
+              autocomplete="name"
+              required
+            />
+            <span class="field-error" id="nameError" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="clara@domain.com"
+              autocomplete="email"
+              required
+            />
+            <span class="field-error" id="emailError" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="subject">Project Type <span class="optional">(Optional)</span></label>
+            <select id="subject" name="subject">
+              <option value="Brand Identity">Brand Identity</option>
+              <option value="Digital Experience">Digital Experience</option>
+              <option value="Editorial & Print">Editorial &amp; Print</option>
+              <option value="General Inquiry">General Inquiry</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell us a little about your project, scope, and ideal timeline."
+              required
+            ></textarea>
+            <span class="field-error" id="messageError" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            Send Inquiry
+          </button>
+
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="currentYear">2026</span> Mercer Studio. Sample design template.
+      </p>
+      <a href="#home" class="footer-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div
+    class="modal"
+    id="projectModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-panel" role="document">
+      <button
+        type="button"
+        class="modal-close"
+        id="modalClose"
+        aria-label="Close project details"
+      >
+        &times;
+      </button>
+
+      <div class="modal-media" id="modalMedia"></div>
+
+      <div class="modal-body">
+        <p class="eyebrow" id="modalCategory"></p>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="body-text" id="modalSummary"></p>
+
+        <dl class="modal-specs">
+          <div>
+            <dt>Client</dt>
+            <dd id="modalClient"></dd>
+          </div>
+          <div>
+            <dt>Year</dt>
+            <dd id="modalYear"></dd>
+          </div>
+          <div>
+            <dt>Scope</dt>
+            <dd id="modalScope"></dd>
+          </div>
+        </dl>
+
+        <p class="modal-outcome" id="modalOutcome"></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
